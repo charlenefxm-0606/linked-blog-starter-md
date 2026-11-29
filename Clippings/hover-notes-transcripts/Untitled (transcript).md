@@ -1,8 +1,8 @@
 ---
 hovernotes-transcript-of: doc_2ab23603-b533-40bd-b930-d8abba5d4446
 hovernotes-transcript-version: 2
-note: "[[Untitled]]"
-source: "https://www.youtube.com/watch?v=0Hs8b27cqEE"
+note: "[[早上的黏糊烧小白菜]]"
+source: https://www.youtube.com/watch?v=0Hs8b27cqEE
 updated: 2026-11-27T18:15:02.339Z
 ---
 
