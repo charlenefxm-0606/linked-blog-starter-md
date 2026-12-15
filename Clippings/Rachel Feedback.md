@@ -200,4 +200,4 @@ hovernotes-id: doc_de71d827-f681-40d7-81f8-ff79ded7455d
 - **Approach to Variation**
     - Pulsing variations (up and down) are a valid way to perform the movement
     - **[Current Focus]** This version emphasizes moving into the position and holding it to establish proper alignment
-    - Try to plan the arch of my foot all the way to the heel.
+    - Try to plan the arch of my foot all the way to the heel. Pretned it like a plank.
