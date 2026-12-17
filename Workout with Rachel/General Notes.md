@@ -18,7 +18,7 @@ Please feel free to add your own notes too if you wish.
 
 **训练 A**
 
-#### Squats
+#### Goblet Squats
 
 **深蹲**
 
