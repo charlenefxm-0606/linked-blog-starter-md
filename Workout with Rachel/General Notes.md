@@ -109,10 +109,13 @@ Please feel free to add your own notes too if you wish.
 
 ![[Demo - Bent Over YTW.svg]]
 
+- YTW positions look good. 
 - Try the bent-over version (linked in your workout).  
   试试俯身版本（训练计划里有链接）。
 - Start by bracing your core (ribs down, butt slightly tucked), then push your hips back into the hinge.  
   先收紧核心（肋骨向下收，骨盆微微后倾），再把臀部向后推，从髋部折叠，让上身前倾。
+- imagine a flashlight coming from your chest, your eyes are gazing 3-5 inches in front of you. From here, you do the YTW positions. 
+- Remember to hold your core strong. 
 - *If you feel your lower back kicking in too much in this position, skip it and let me know.*  
   *如果这个姿势让你觉得下背部发力过多，先跳过这个动作，再告诉我。*
 
@@ -131,6 +134,7 @@ Please feel free to add your own notes too if you wish.
 
 ![[Demo - Lateral Split Squat.svg]]
 
+- Rachel noticed a little bit of knees wobbling. 
 - Start with your feet wide and keep them planted.  
   起始时双脚宽站，脚踩稳。  
   You don’t need to step into it.  
@@ -255,6 +259,7 @@ Additional coaching cues from [[remote blog/Workout with Rachel/Rachel Feedback|
 
 ![[Demo - Lateral Split Squat.svg]]
 
+- Rachel noticed a little wobbling. 
 - Start in a wide stance with both feet planted, then shift more weight onto one leg, from roughly 50/50 to 70/30.  
   双脚宽站并踩稳，再把更多重量移到一侧，比如从左右各 50% 调整到 70%／30%。
 - If the working knee wobbles or drifts too far forward, sit your hips back as if reaching for a chair.  
